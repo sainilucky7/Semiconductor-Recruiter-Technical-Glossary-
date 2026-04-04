@@ -1,1 +1,1 @@
-# Semiconductor-Recruiter-Technical-Glossary-
+# Semiconductor-Recruiter-Technical-Glossary
